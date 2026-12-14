@@ -15,3 +15,6 @@ stateful_rag_dialog_engine/output-check.json
 stateful_rag_dialog_engine/track_data_pr/test-check.json
 stateful_rag_dialog_engine/track_data_pr/train-check.json
 *.cache/
+
+TTS/val/
+TTS/wav16k/
